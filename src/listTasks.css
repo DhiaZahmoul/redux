@@ -1,0 +1,23 @@
+.list-tasks-container {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 24px 32px;
+  margin: 32px 40px 24px 40px;
+  box-shadow: 0 4px 12px rgba(60, 60, 60, 0.06);
+  max-width: 900px;
+}
+
+.list-tasks-container h2 {
+  margin-top: 0;
+  color: #222;
+  font-weight: 600;
+  font-size: 1.4em;
+  margin-bottom: 18px;
+}
+
+.list-tasks-container p {
+  color: #666;
+  font-size: 1em;
+  margin: 16px 0;
+}
